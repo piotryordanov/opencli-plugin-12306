@@ -1,0 +1,17 @@
+{
+  "name": "opencli-plugin-12306",
+  "version": "0.1.0",
+  "description": "12306 railway adapters plugin for OpenCLI",
+  "type": "module",
+  "license": "Apache-2.0",
+  "keywords": [
+    "opencli",
+    "opencli-plugin",
+    "12306",
+    "railway",
+    "china"
+  ],
+  "peerDependencies": {
+    "@jackwener/opencli": ">=1.0.0"
+  }
+}
