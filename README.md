@@ -1,5 +1,7 @@
 # opencli-plugin-12306
 
+[![Mentioned in Awesome OpenCLI](https://awesome.re/mentioned-badge.svg)](https://github.com/Alpha-Innovation-Labs/awesome-opencli)
+
 `opencli-plugin-12306` 是一个面向 OpenCLI 的 12306 查询插件，支持站点编码查询、直达余票查询、中转余票查询、车次经停站查询。
 
 > 来源说明：本插件的核心业务思路与 12306 接口对接逻辑，参考并迁移自项目：
